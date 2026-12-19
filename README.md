@@ -56,3 +56,33 @@ I would confirm the council's rules, then add deterministic financial checks, du
 ## demo video
 
 Demo video: [Add demo video link here]
+
+
+**Architecture**
+
+a. System Architecture Diagram
+<img width="1755" height="896" alt="System architecture" src="https://github.com/user-attachments/assets/d40aa678-cd8c-45b2-9087-75ebc54a19ef" />
+The application uses a React and Vite frontend connected to a Python FastAPI backend through REST APIs.
+The backend processes uploaded invoices using PyMuPDF for text extraction, Tesseract OCR for scanned documents, and Google Gemini for structured data extraction.
+SQLite stores invoice records, extracted information, validation results, and review history, while uploaded files are stored locally.
+Business-rule validation identifies potential issues and helps users decide which invoices need human review.
+
+b. Frontend Component Architecture Diagram
+<img width="1536" height="1024" alt="Frontend component architecture" src="https://github.com/user-attachments/assets/ad28b2fe-9e2f-49a2-91c5-080b7d8d1174" />
+The frontend is built using React, Vite, and TypeScript to provide an interactive invoice management interface.
+It organizes the application into modules for invoice uploading, invoice listing, invoice details, and extracted data viewing.
+Reusable UI components manage forms, buttons, status indicators, loading states, and error messages.
+Frontend services communicate with the FastAPI backend to retrieve invoice data, trigger AI extraction, and display processing and validation results.
+
+c.API Request & Response Flow
+<img width="1774" height="887" alt="Api request and response flow" src="https://github.com/user-attachments/assets/042dd887-af9d-40b0-9e5e-06ab8af998dd" />
+The React frontend communicates with the FastAPI backend through REST API endpoints.
+Users upload invoice files, and the backend processes them through text extraction, OCR, and AI-based data extraction.
+The backend stores invoice information and processing results in SQLite and returns structured JSON responses to the frontend.
+The frontend displays extracted fields, processing status, and validation results to help users identify invoices requiring human review.
+
+
+
+
+
+
