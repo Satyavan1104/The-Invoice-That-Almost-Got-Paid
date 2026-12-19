@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Node and Vite
+node_modules/
+dist/
+.vite/
+
+# Local environment variables (keep example templates)
+.env
+.env.*
+!.env.example
+
+# Local database and uploaded invoice files
+*.db
+*.sqlite
+*.sqlite3
+backend/uploads/
+backend/data/
+
