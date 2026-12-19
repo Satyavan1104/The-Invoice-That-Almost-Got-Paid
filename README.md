@@ -53,7 +53,7 @@ I used GitHub Copilot to help plan, implement, debug, and test the application. 
 
 I would confirm the council's rules, then add deterministic financial checks, duplicate warnings, and a clear recommendation with reasons. I would also add a clerk correction and audit workflow, authentication, and stronger operational safeguards before considering real or shared use.
 
-## demo video
+## demo video Architecture
 
 Demo video: [Add demo video link here]
 
