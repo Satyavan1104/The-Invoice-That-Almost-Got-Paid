@@ -70,7 +70,7 @@ Database page
 <img width="954" height="502" alt="Screenshot 2026-12-20 094946" src="https://github.com/user-attachments/assets/ee0b65c4-8bc3-43cf-a1b7-d75f1553eee5" />
 
 
-**Architecture Screenshot**
+**Architecture**
 
 a.System Architecture Diagram
 <img width="1755" height="896" alt="System architecture" src="https://github.com/user-attachments/assets/d40aa678-cd8c-45b2-9087-75ebc54a19ef" />
