@@ -62,9 +62,11 @@ Demo video:https://drive.google.com/file/d/1h5iilWobDt7OVtGOt92N0XC9Uijz8Mdy/vie
 <img width="959" height="443" alt="Screenshot 2026-12-20 094705" src="https://github.com/user-attachments/assets/ff251a9d-645e-4afa-b703-be6700cb5d77" />
 
 Result page
+
 <img width="372" height="437" alt="Screenshot 2026-12-20 094807" src="https://github.com/user-attachments/assets/1ad02047-7eb5-4e15-88bb-dd6e76d867c6" />
 
 Database page
+
 <img width="954" height="502" alt="Screenshot 2026-12-20 094946" src="https://github.com/user-attachments/assets/ee0b65c4-8bc3-43cf-a1b7-d75f1553eee5" />
 
 
