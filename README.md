@@ -94,6 +94,7 @@ The backend stores invoice information and processing results in SQLite and retu
 The frontend displays extracted fields, processing status, and validation results to help users identify invoices requiring human review.
 
 **Invoice_Intelligence_Copilot_Prompt_and_Chat**
+
 [Invoice_Intelligence_Copilot_Prompt_and_Chat_Record.pdf](https://github.com/user-attachments/files/36608336/Invoice_Intelligence_Copilot_Prompt_and_Chat_Record.pdf)
 
 
