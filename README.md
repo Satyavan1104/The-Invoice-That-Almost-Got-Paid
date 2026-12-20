@@ -55,19 +55,29 @@ I would confirm the council's rules, then add deterministic financial checks, du
 
 ## demo video Architecture
 
-Demo video: [Add demo video link here]
+Demo video:https://drive.google.com/file/d/1h5iilWobDt7OVtGOt92N0XC9Uijz8Mdy/view?usp=drivesdk
+
+**Screenshots**
+
+<img width="959" height="443" alt="Screenshot 2026-12-20 094705" src="https://github.com/user-attachments/assets/ff251a9d-645e-4afa-b703-be6700cb5d77" />
+
+Result page
+<img width="372" height="437" alt="Screenshot 2026-12-20 094807" src="https://github.com/user-attachments/assets/1ad02047-7eb5-4e15-88bb-dd6e76d867c6" />
+
+Database page
+<img width="954" height="502" alt="Screenshot 2026-12-20 094946" src="https://github.com/user-attachments/assets/ee0b65c4-8bc3-43cf-a1b7-d75f1553eee5" />
 
 
-**Architecture**
+**Architecture Screenshot**
 
-a. System Architecture Diagram
+a.System Architecture Diagram
 <img width="1755" height="896" alt="System architecture" src="https://github.com/user-attachments/assets/d40aa678-cd8c-45b2-9087-75ebc54a19ef" />
 The application uses a React and Vite frontend connected to a Python FastAPI backend through REST APIs.
 The backend processes uploaded invoices using PyMuPDF for text extraction, Tesseract OCR for scanned documents, and Google Gemini for structured data extraction.
 SQLite stores invoice records, extracted information, validation results, and review history, while uploaded files are stored locally.
 Business-rule validation identifies potential issues and helps users decide which invoices need human review.
 
-b. Frontend Component Architecture Diagram
+b.Frontend Component Architecture Diagram
 <img width="1536" height="1024" alt="Frontend component architecture" src="https://github.com/user-attachments/assets/ad28b2fe-9e2f-49a2-91c5-080b7d8d1174" />
 The frontend is built using React, Vite, and TypeScript to provide an interactive invoice management interface.
 It organizes the application into modules for invoice uploading, invoice listing, invoice details, and extracted data viewing.
